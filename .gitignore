@@ -1,0 +1,11 @@
+__pycache__
+.venv
+.env
+uv.lock
+\.claude
+\discuss
+\docs
+\tasks
+\logs
+accounts.toml
+CLAUDE.md
